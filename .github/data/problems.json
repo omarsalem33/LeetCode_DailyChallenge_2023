@@ -5725,6 +5725,10 @@
         {
             "day": "01",
             "title": "Ugly Number III"
+        },
+        {
+            "day": "02",
+            "title": "Smallest String With Swaps"
         }
     ]
 }
