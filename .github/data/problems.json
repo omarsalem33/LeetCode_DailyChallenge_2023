@@ -5733,6 +5733,10 @@
         {
             "day": "03",
             "title": "Sort Items by Groups Respecting Dependencies"
+        },
+        {
+            "day": "04",
+            "title": "First Matching Character From Both Ends"
         }
     ]
 }
