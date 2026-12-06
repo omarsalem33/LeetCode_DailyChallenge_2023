@@ -5741,6 +5741,10 @@
         {
             "day": "05",
             "title": "Resulting String After Adjacent Removals"
+        },
+        {
+            "day": "06",
+            "title": "Valid Arrangement of Pairs"
         }
     ]
 }
