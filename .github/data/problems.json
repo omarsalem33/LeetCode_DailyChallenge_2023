@@ -5749,6 +5749,10 @@
         {
             "day": "07",
             "title": "Minimum Number of Food Buckets to Feed the Hamsters"
+        },
+        {
+            "day": "08",
+            "title": "Minimum Average Difference"
         }
     ]
 }
