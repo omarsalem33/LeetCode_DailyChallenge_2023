@@ -5753,6 +5753,10 @@
         {
             "day": "08",
             "title": "Minimum Average Difference"
+        },
+        {
+            "day": "09",
+            "title": "Match Substring After Replacement"
         }
     ]
 }
