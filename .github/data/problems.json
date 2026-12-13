@@ -5769,6 +5769,10 @@
         {
             "day": "12",
             "title": "Maximum Product of Three Elements After One Replacement"
+        },
+        {
+            "day": "13",
+            "title": "Replace All Digits with Characters"
         }
     ]
 }
