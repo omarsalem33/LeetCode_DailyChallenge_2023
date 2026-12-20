@@ -5797,6 +5797,10 @@
         {
             "day": "19",
             "title": "Check If String Is a Prefix of Array"
+        },
+        {
+            "day": "20",
+            "title": "Sum of Subarray Ranges"
         }
     ]
 }
