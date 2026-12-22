@@ -5805,6 +5805,10 @@
         {
             "day": "21",
             "title": "Check if an Original String Exists Given Two Encoded Strings"
+        },
+        {
+            "day": "22",
+            "title": "Minimum Deletions for At Most K Distinct Characters"
         }
     ]
 }
