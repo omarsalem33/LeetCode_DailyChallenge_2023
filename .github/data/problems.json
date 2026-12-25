@@ -5817,6 +5817,10 @@
         {
             "day": "24",
             "title": "Bulb Switcher"
+        },
+        {
+            "day": "25",
+            "title": "Bulb Switcher II"
         }
     ]
 }
