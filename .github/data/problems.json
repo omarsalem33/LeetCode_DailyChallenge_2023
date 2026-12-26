@@ -5821,6 +5821,10 @@
         {
             "day": "25",
             "title": "Bulb Switcher II"
+        },
+        {
+            "day": "26",
+            "title": "Toggle Light Bulbs"
         }
     ]
 }
