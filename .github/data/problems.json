@@ -5825,6 +5825,10 @@
         {
             "day": "26",
             "title": "Toggle Light Bulbs"
+        },
+        {
+            "day": "27",
+            "title": "Traffic Signal Color"
         }
     ]
 }
