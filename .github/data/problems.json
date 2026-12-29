@@ -5833,6 +5833,10 @@
         {
             "day": "28",
             "title": "Minimum Lights to Illuminate a Road"
+        },
+        {
+            "day": "29",
+            "title": "Maximum Profit from Valid Topological Order in DAG"
         }
     ]
 }
