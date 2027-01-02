@@ -499,6 +499,10 @@
         {
             "day": "01",
             "title": "First Bad Version"
+        },
+        {
+            "day": "02",
+            "title": "Second Largest Digit in a String"
         }
     ],
     "02- February": [
